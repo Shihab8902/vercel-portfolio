@@ -104,6 +104,7 @@ export function About() {
               </p>
 
               <span>Updated UI</span>
+
             </div>
           </motion.div>
         </div>
